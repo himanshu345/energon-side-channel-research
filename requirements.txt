@@ -1,0 +1,4 @@
+torch
+nvidia-ml-py
+matplotlib
+numpy
